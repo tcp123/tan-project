@@ -1,0 +1,9 @@
+<p>product-list works!</p>
+<!-- product-list.component.html -->
+ <app-category-selector></app-category-selector>
+<h3>Products in Category: {{ selectedCategory }}</h3>
+<ul>
+  <li *ngFor="let product of filteredProducts">{{ product }}</li>
+</ul>
+
+

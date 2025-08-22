@@ -1,0 +1,17 @@
+<h2>{{ isEditMode ? 'Edit' : 'Add' }} Employee</h2>
+
+<form [formGroup]="empForm" (ngSubmit)="onSubmit()">
+  <label>Name:</label>
+  <input formControlName="name">
+  <div *ngIf="empForm.get('name')?.invalid && empForm.get('name')?.touched">
+    Name is required
+  </div>
+
+  <label>Email:</label>
+  <input formControlName="email">
+  <div *ngIf="empForm.get('email')?.invalid && empForm.get('email')?.touched">
+    Valid email is required
+  </div>
+
+  <button type="submit" [disabled]="empForm.invalid">Submit</button>
+</form>

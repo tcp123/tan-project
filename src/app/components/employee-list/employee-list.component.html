@@ -1,0 +1,20 @@
+<h2>Employees</h2>
+<button (click)="onAdd()">Add New</button>
+<table>
+  <thead>
+    <tr><th>Name</th><th>Email</th><th>Actions</th></tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let emp of employees">
+      <td>{{ emp.name }}</td>
+      <td>{{ emp.email }}</td>
+      <td>
+        <button (click)="onEdit(emp.id)">Edit</button>
+        <button (click)="onDelete(emp.id)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<h2>Products</h2>
+<a routerLink="/products">Product Filter</a>
+
